@@ -2,11 +2,8 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="e48a5adf-d166-4d09-9ccd-19bbf2a1ecb1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Validation전략.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Home.md" beforeDir="false" afterPath="$PROJECT_DIR$/Home.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/definitions-dto-vo-entity-dao.md" beforeDir="false" afterPath="$PROJECT_DIR$/용어정리-dto-vo-entity-dao.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
