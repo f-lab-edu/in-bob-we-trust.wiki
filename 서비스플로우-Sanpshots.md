@@ -6,6 +6,6 @@
 
 ![ver1](./resources/serviceflow-snapshot1.png)
 
-### Ver. 2
+### Ver. 2 (of 2022.01.19)
 
 ![ver2](./resources/serviceflow-snapshot2.png)

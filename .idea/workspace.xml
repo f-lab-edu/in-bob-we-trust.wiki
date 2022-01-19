@@ -2,9 +2,6 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="e48a5adf-d166-4d09-9ccd-19bbf2a1ecb1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/resources/serviceflow-snapshot1.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resources/serviceflow-snapshot2.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/서비스플로우-Sanpshots.md" beforeDir="false" afterPath="$PROJECT_DIR$/서비스플로우-Sanpshots.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
