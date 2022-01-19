@@ -1,7 +1,7 @@
 # In Bob We Trust
 
 - [프로젝트 소개](https://github.com/f-lab-edu/in-bob-we-trust)
-- [서비스플로우 snapshots](https://github.com/f-lab-edu/in-bob-we-trust/wiki/service-flow-snapshots)
+- [서비스플로우 snapshots](https://github.com/f-lab-edu/in-bob-we-trust/wiki/서비스플로우-snapshots)
 
 ## Business Rules
 
