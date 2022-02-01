@@ -12,5 +12,5 @@
 
 ### Ver. 3 (of 2022.01.28)
 
-![ver3](./resources/serviceflow-snapshot2.png)
+![ver3](./resources/serviceflow-snapshot3.png)
 

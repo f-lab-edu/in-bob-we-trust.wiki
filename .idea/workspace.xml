@@ -2,8 +2,6 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="e48a5adf-d166-4d09-9ccd-19bbf2a1ecb1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/resources/serviceflow-snapshot3.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/runConfigurations.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/서비스플로우-snapshots.md" beforeDir="false" afterPath="$PROJECT_DIR$/서비스플로우-snapshots.md" afterDir="false" />
     </list>
@@ -14,6 +12,14 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitSEFilterConfiguration">
+    <file-type-list>
+      <filtered-out-file-type name="LOCAL_BRANCH" />
+      <filtered-out-file-type name="REMOTE_BRANCH" />
+      <filtered-out-file-type name="TAG" />
+      <filtered-out-file-type name="COMMIT_BY_MESSAGE" />
+    </file-type-list>
   </component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
@@ -49,7 +55,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1638406950377</updated>
-      <workItem from="1643599399667" duration="38000" />
+      <workItem from="1643599399667" duration="336000" />
+      <workItem from="1643708834284" duration="38000" />
     </task>
     <servers />
   </component>
